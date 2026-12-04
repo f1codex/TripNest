@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | TripNest</title><link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-visual login-visual">
+      <a class="brand visual-brand" href="index.html"><span class="brand-mark">✦</span> TripNest</a>
+      <div class="visual-caption"><p class="eyebrow">WELCOME BACK, EXPLORER</p><h1>Your next adventure is just a login away.</h1><p>Pick up where you left off and find somewhere wonderful to go.</p></div>
+      <span class="visual-credit">Your next adventure starts here.</span>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-form-wrap login-form-wrap">
+        <a class="back-link" href="index.html">← Back to home</a>
+        <p class="eyebrow">WELCOME TO TRIPNEST</p><h2>Good to see you!</h2><p class="form-intro">Log in to continue your journey.</p>
+        <form id="loginForm" novalidate>
+          <div class="form-group"><label for="loginEmail">Email address</label><input id="loginEmail" type="email" placeholder="you@example.com"></div>
+          <div class="form-group"><label for="loginPassword">Password</label><div class="password-wrap"><input id="loginPassword" type="password" placeholder="Enter your password"><button type="button" class="show-password" data-target="loginPassword">Show</button></div></div>
+          <div class="login-options"><label class="check-row"><input type="checkbox" id="rememberMe"><span>Remember me</span></label><a href="#" id="forgotPassword">Forgot password?</a></div>
+          <p class="form-message" id="loginMessage" role="status"></p>
+          <button class="btn auth-submit" type="submit">Log in <span>→</span></button>
+        </form>
+        <p class="auth-switch">New to TripNest? <a href="register.html">Create an account</a></p>
+        <p class="demo-note">Demo login uses the account registered in this browser.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

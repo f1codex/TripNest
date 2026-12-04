@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account | TripNest</title><link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body class="auth-body">
+  <main class="auth-layout">
+    <section class="auth-visual register-visual">
+      <a class="brand visual-brand" href="index.html"><span class="brand-mark">✦</span> TripNest</a>
+      <div class="visual-caption"><p class="eyebrow">THE WORLD IS WAITING</p><h1>Start Your Journey With TripNest</h1><p>Your next adventure starts here. Find new places, meet new stories and make memories.</p></div>
+      <span class="visual-credit">Explore freely. Travel beautifully.</span>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-form-wrap">
+        <a class="back-link" href="index.html">← Back to home</a>
+        <p class="eyebrow">CREATE YOUR ACCOUNT</p><h2>Join the journey</h2><p class="form-intro">Create an account to start exploring with TripNest.</p>
+        <form id="registerForm" novalidate>
+          <div class="form-group"><label for="fullName">Full name</label><input id="fullName" type="text" placeholder="Enter your full name"></div>
+          <div class="form-group"><label for="regEmail">Email address</label><input id="regEmail" type="email" placeholder="you@example.com"></div>
+          <div class="form-group"><label for="phone">Phone number</label><input id="phone" type="tel" placeholder="10-digit phone number"></div>
+          <div class="form-group"><label for="regPassword">Password</label><div class="password-wrap"><input id="regPassword" type="password" placeholder="At least 8 characters"><button type="button" class="show-password" data-target="regPassword">Show</button></div></div>
+          <div class="form-group"><label for="confirmPassword">Confirm password</label><div class="password-wrap"><input id="confirmPassword" type="password" placeholder="Enter password again"><button type="button" class="show-password" data-target="confirmPassword">Show</button></div></div>
+          <label class="check-row"><input type="checkbox" id="terms"> <span>I agree to the terms and conditions.</span></label>
+          <p class="form-message" id="registerMessage" role="status"></p>
+          <button class="btn auth-submit" type="submit">Create account <span>→</span></button>
+        </form>
+        <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+        <p class="demo-note">Student project demo: details are stored only in this browser.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

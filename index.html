@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripNest | Your next adventure starts here</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-mark">✦</span> TripNest</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="#destinations">Destinations</a>
+        <a href="#about">About Us</a><a href="#contact">Contact</a>
+        <span id="userArea" class="user-area"></span>
+        <a class="nav-login" href="login.html">Login</a>
+        <a class="btn btn-small" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content container">
+        <p class="eyebrow">FIND YOUR HAPPY PLACE</p>
+        <h1>Discover Your Next <span>Adventure</span></h1>
+        <p class="hero-copy">Explore beautiful destinations and create unforgettable memories.</p>
+        <form class="search-panel" id="searchForm">
+          <label>Where to?
+            <input type="text" id="destinationSearch" placeholder="Try Manali, Goa..." aria-label="Destination">
+          </label>
+          <label>Travel date
+            <input type="date" id="travelDate" aria-label="Travel date">
+          </label>
+          <label>Travelers
+            <select id="travelers" aria-label="Number of travelers">
+              <option value="1">1 traveler</option><option value="2" selected>2 travelers</option>
+              <option value="3">3 travelers</option><option value="4">4 travelers</option>
+              <option value="5">5+ travelers</option>
+            </select>
+          </label>
+          <button class="btn search-btn" type="submit">Explore Now <span>→</span></button>
+        </form>
+        <p class="search-note" id="searchMessage">A little inspiration for your next getaway.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">EXPLORE THE EXTRAORDINARY</p><h2>Popular destinations</h2></div>
+        <p>Handpicked places for memories that last a lifetime.</p>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-name="manali">
+          <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=900&q=85" alt="Snow-covered mountains in Manali">
+          <div class="card-content"><div class="card-top"><span class="location-tag">Himachal Pradesh</span><span class="rating">★ 4.9</span></div>
+            <h3>Manali</h3><p>Mountain air, pine forests and peaceful escapes.</p><div class="card-bottom"><span>Starting from <strong>₹5,999</strong></span><a href="register.html">Explore ↗</a></div></div>
+        </article>
+        <article class="destination-card" data-name="goa">
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Beautiful tropical beach in Goa">
+          <div class="card-content"><div class="card-top"><span class="location-tag">Goa, India</span><span class="rating">★ 4.8</span></div>
+            <h3>Goa</h3><p>Golden beaches, sunset views and coastal vibes.</p><div class="card-bottom"><span>Starting from <strong>₹4,499</strong></span><a href="register.html">Explore ↗</a></div></div>
+        </article>
+        <article class="destination-card" data-name="jaipur">
+          <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=85" alt="Hawa Mahal heritage architecture in Jaipur">
+          <div class="card-content"><div class="card-top"><span class="location-tag">Rajasthan</span><span class="rating">★ 4.7</span></div>
+            <h3>Jaipur</h3><p>Royal palaces, colorful markets and rich history.</p><div class="card-bottom"><span>Starting from <strong>₹3,999</strong></span><a href="register.html">Explore ↗</a></div></div>
+        </article>
+        <article class="destination-card" data-name="kerala">
+          <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=900&q=85" alt="Traditional houseboat on Kerala backwaters">
+          <div class="card-content"><div class="card-top"><span class="location-tag">Kerala, India</span><span class="rating">★ 4.9</span></div>
+            <h3>Kerala</h3><p>Quiet backwaters, lush greenery and slow living.</p><div class="card-bottom"><span>Starting from <strong>₹6,499</strong></span><a href="register.html">Explore ↗</a></div></div>
+        </article>
+      </div>
+      <p class="empty-message" id="emptyMessage" hidden>No destinations match your search. Try another place.</p>
+    </section>
+
+    <section class="why-section" id="about">
+      <div class="container">
+        <div class="section-heading centered"><div><p class="eyebrow">THE TRIPNEST DIFFERENCE</p><h2>Travel made delightful</h2></div>
+          <p>From the first idea to the journey itself, we keep travel simple.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">♡</span><h3>Affordable Travel Packages</h3><p>Discover memorable experiences that are kind to your budget.</p></article>
+          <article class="feature-card"><span class="feature-icon">✈</span><h3>Easy Booking Experience</h3><p>A clear, simple way to explore destinations and plan a getaway.</p></article>
+          <article class="feature-card"><span class="feature-icon">◎</span><h3>Discover Amazing Destinations</h3><p>Find inspiring places, from peaceful hills to sunny coastlines.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section container">
+      <div><p class="eyebrow">YOUR STORY IS OUT THERE</p><h2>Ready to collect beautiful moments?</h2><p>Join TripNest and let your next adventure begin.</p></div>
+      <a class="btn btn-light" href="register.html">Join TripNest <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+      <div><a class="brand footer-brand" href="index.html"><span class="brand-mark">✦</span> TripNest</a><p>Your next adventure starts here. Explore more, worry less, and make every journey count.</p></div>
+      <div><h4>Explore</h4><a href="index.html">Home</a><a href="#destinations">Destinations</a><a href="#about">About Us</a></div>
+      <div><h4>Get in touch</h4><a href="mailto:hello@tripnest.example">hello@tripnest.example</a><a href="login.html">Your account</a></div>
+    </div>
+    <div class="container copyright">© 2026 TripNest. Made for explorers.</div>
+  </footer>
+</body>
+</html>
